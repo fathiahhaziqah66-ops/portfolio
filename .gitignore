@@ -33,3 +33,4 @@ public/projects/*.mp4
 public/projects/*.webm
 public/certificates/*.pdf
 public/certificates/*.jpg
+.vercel
