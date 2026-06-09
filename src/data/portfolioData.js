@@ -79,11 +79,11 @@ export const PROJECTS = [
     category: "Mobile Development",
     tags: ["Kotlin", "Firebase", "Android Studio", "Firestore"],
     image: "/projects/healthymeal.gif",
-    demoVideos: [""],
-    liveLink: ["https://drive.google.com/file/d/1Ga7uO9UqdUYgiXagU2FM3Evi5HvHymTK/view?usp=drive_link",
-    "https://drive.google.com/file/d/1xdrYsY8la06hG-j0oLH2G-T8qc3EpnjI/view?usp=drive_link",
-    "https://drive.google.com/file/d/11rG95FfvfYRQIrAUJ0an2PytdoU2dmj2/view?usp=drive_link"],
-
+    demoVideos: [
+      "https://drive.google.com/file/d/1Ga7uO9UqdUYgiXagU2FM3Evi5HvHymTK/preview",
+      "https://drive.google.com/file/d/1xdrYsY8la06hG-j0oLH2G-T8qc3EpnjI/preview",
+      "https://drive.google.com/file/d/11rG95FfvfYRQIrAUJ0an2PytdoU2dmj2/preview"],
+      liveLink: "",
     context:
       "A Kotlin-based food ordering Android app designed for elderly Malaysians, with voice commands and multilingual support.",
     problem:
