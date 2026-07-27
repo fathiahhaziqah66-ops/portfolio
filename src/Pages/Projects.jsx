@@ -213,16 +213,35 @@ const ProjectModal = ({ project, onClose }) => {
         ))}
 
         {/* Live demo link */}
-        {project.liveLink && (
-          <a
-            href={project.liveLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 mt-2 px-5 py-2.5 rounded-xl text-sm font-semibold text-white pink-gradient hover:opacity-90 transition-opacity"
-          >
-            <ExternalLink size={16} /> View Demo
-          </a>
-        )}
+{project.liveLink && (
+  <a
+    href={project.liveLink}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-2 mt-2 px-5 py-2.5 rounded-xl text-sm font-semibold text-white pink-gradient hover:opacity-90 transition-opacity"
+  >
+    <ExternalLink size={16} />
+    View Demo
+  </a>
+)}
+
+{/* Extra links (Canva presentation etc) */}
+{project.extraLinks && project.extraLinks.length > 0 && (
+  <div className="flex flex-wrap gap-3 mt-3">
+    {project.extraLinks.map((link) => (
+      <a
+        key={link.label}
+        href={link.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold glass-card border border-pink-500/30 text-pink-300 hover:border-pink-400/60 hover:text-pink-200 transition-all"
+      >
+        <ExternalLink size={14} />
+        {link.label}
+      </a>
+    ))}
+  </div>
+)}
       </div>
     </div>
   );

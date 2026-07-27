@@ -73,26 +73,52 @@ export const PROJECTS = [
   approach:
     "Java OOP principles kept the codebase clean and maintainable. IDE Eclipse used for development with SQL for data storage.",
 },
-  {
-    id: "healthymeal",
-    title: "HealthyMeal",
-    category: "Mobile Development",
-    tags: ["Kotlin", "Firebase", "Android Studio", "Firestore"],
-    image: "/projects/healthymeal.gif",
-    demoVideos: [
-      "https://drive.google.com/file/d/1Ga7uO9UqdUYgiXagU2FM3Evi5HvHymTK/preview",
-      "https://drive.google.com/file/d/1xdrYsY8la06hG-j0oLH2G-T8qc3EpnjI/preview",
-      "https://drive.google.com/file/d/11rG95FfvfYRQIrAUJ0an2PytdoU2dmj2/preview"],
-      liveLink: "",
-    context:
-      "A Kotlin-based food ordering Android app designed for elderly Malaysians, with voice commands and multilingual support.",
-    problem:
-      "Elderly users struggle with complex ordering interfaces — small fonts, confusing navigation, and no voice accessibility.",
-    mission:
-      "Deliver an accessible, voice-enabled food ordering platform (Buyer / Vendor / Admin roles) with location-based filtering.",
-    approach:
-      "Firebase Auth & Firestore for real-time sync. Large UI components, high-contrast colours, and Android SpeechRecognizer for accessibility.",
-  },
+{
+  id: "healthymeal",
+  title: "HealthyMeal",
+  category: "Mobile Development",
+  tags: [
+    "Kotlin",
+    "Firebase",
+    "Android Studio",
+    "Firestore",
+    "Jetpack Compose",
+  ],
+  image: "/projects/healthymeal.gif",
+
+  demoVideos: [
+    "https://drive.google.com/file/d/1Ga7uO9UqdUYgiXagU2FM3Evi5HvHymTK/preview",
+    "https://drive.google.com/file/d/1xdrYsY8la06hG-j0oLH2G-T8qc3EpnjI/preview",
+    "https://drive.google.com/file/d/11rG95FfvfYRQIrAUJ0an2PytdoU2dmj2/preview",
+    "https://drive.google.com/file/d/1SqiXUvHt4D6KTo3bis9KXw2dEfcs7HzT/preview",
+    "https://drive.google.com/file/d/1XRHkTR3119yD2KZ39S_P0xNth_0XeXGR/preview",
+  ],
+
+  liveLink: "",
+
+  extraLinks: [
+    {
+      label: "🎞 Presentation Video",
+      url: "https://canva.link/wh3zkzch4b23mmp",
+    },
+    {
+      label: "📊 Presentation Slides",
+      url: "https://canva.link/kmgfznudtd4eiy4",
+    },
+  ],
+
+  context:
+    "Final Year Project — a Kotlin-based food ordering Android app (SDG 3) designed for elderly Malaysians, featuring voice commands and multilingual support.",
+
+  problem:
+    "Elderly users struggle with complex ordering interfaces — small fonts, confusing navigation, and no voice accessibility.",
+
+  mission:
+    "Deliver an accessible, voice-enabled food ordering platform (Buyer / Vendor / Admin roles) with location-based restaurant filtering.",
+
+  approach:
+    "Firebase Auth & Firestore for real-time sync. Room Database for offline persistence. Hybrid Storage Architecture for cross-device scalability. Large UI components and Android SpeechRecognizer for accessibility.",
+},
   {
     id: "western-restaurant",
     title: "Western Restaurant",
