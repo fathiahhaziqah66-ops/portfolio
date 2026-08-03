@@ -11,6 +11,7 @@ import Footer from "./components/Footer";
 
 const Projects       = lazy(() => import("./Pages/Projects"));
 const Certifications = lazy(() => import("./Pages/Certifications"));
+const Awards = lazy(() => import("./Pages/Awards"));
 const Contact        = lazy(() => import("./Pages/Contact"));
 const WelcomeScreen  = lazy(() => import("./Pages/WelcomeScreen"));
 
@@ -32,6 +33,7 @@ const LandingPage = ({ showWelcome, setShowWelcome }) => (
         <Suspense fallback={<div className="h-40"/>}>
           <Projects />
           <Certifications />
+          <Awards />
           <Contact />
         </Suspense>
         <Footer />

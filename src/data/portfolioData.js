@@ -294,4 +294,39 @@ export const CERTIFICATIONS = [
     file: "/certificates/kem-komputeran.pdf",
     color: "#6c3d91",
   },
+  {
+  id: "powerbi",
+  title: "Power BI",
+  issuer: "Microsoft",
+  date: "2025",
+  certNumber: "",
+  file: "/certificates/powerbi.pdf",
+  color: "#f2c811",
+},
+];
+
+// ─── AWARDS & HONORS ─────────────────────────────────────────
+
+export const AWARDS = [
+  {
+    id: "dean-sem1-2324",
+    title: "Dean's Award",
+    semester: "Semester 1, 2023/2024",
+    issuer: "Universiti Kebangsaan Malaysia (UKM)",
+    file: "/certificates/Dekan_Sem1_20232024.pdf",
+  },
+  {
+    id: "dean-sem2-2324",
+    title: "Dean's Award",
+    semester: "Semester 2, 2023/2024",
+    issuer: "Universiti Kebangsaan Malaysia (UKM)",
+    file: "/certificates/Dekan_Sem2_20232024.pdf",
+  },
+  {
+    id: "dean-sem1-2425",
+    title: "Dean's Award",
+    semester: "Semester 1, 2024/2025",
+    issuer: "Universiti Kebangsaan Malaysia (UKM)",
+    file: "/certificates/Dekan_Sem1_20242025.pdf",
+  },
 ];
